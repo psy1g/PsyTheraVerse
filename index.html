@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PsyTheraVerse: Your Gateway to Mind Science</title>
+  <style>
+    :root{
+      --bg:#d2e8ff; /* very light blue */
+      --text:#000;  /* black */
+      --card:#fff;
+      --border:#c7d8f5;
+      --muted:#f3f7ff;
+      --accent:#0b5ed7;
+    }
+    html,body{height:100%;}
+    body{margin:0; background:var(--bg); color:var(--text); font-family:"Times New Roman", Times, serif; font-size:12pt; display:flex; flex-direction:column;}
+    header{padding:24px 16px 8px; text-align:center;}
+    .title{font-weight:700; font-size:clamp(26px, 5vw, 42px); line-height:1.1;}
+    .subtitle{margin-top:6px; font-size:clamp(12px, 2vw, 14px); opacity:.85}
+
+    .container{width:min(1200px, 92%); margin:0 auto;}
+
+    /* CENTERED, SYMMETRICAL LAYOUT */
+    .layout{display:grid; grid-template-columns:1fr; gap:24px; margin:18px 0 10px; justify-content:center;}
+    @media (min-width: 980px){ .layout{ grid-template-columns: 1fr 1fr; } }
+
+    .card{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px; box-shadow:0 6px 18px rgba(0,0,0,.05);}    
+
+    details{border:1px solid var(--border); border-radius:12px; background:#fff; padding:12px 14px;}
+    details+details{margin-top:10px;}
+    summary{cursor:pointer; font-weight:700;}
+    .pair{display:grid; grid-template-columns: 170px 1fr; gap:10px; margin:6px 0;}
+    .pair div:first-child{opacity:.85; font-weight:700;}
+    .badge{display:inline-block; font-size:11px; background:var(--muted); border:1px solid var(--border); border-radius:999px; padding:4px 8px; margin-left:6px;}
+    .small{font-size:11pt; opacity:.85}
+
+    footer{display:flex; justify-content:space-between; align-items:center; font-size:10pt; opacity:.85; margin:28px 0 40px; width:min(1200px,92%); margin-left:auto; margin-right:auto;}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="title">PsyTheraVerse: Your Gateway to Mind Science</div>
+    <div class="subtitle">A compact catalogue of psychological therapies and assessments—clear, educational, and evidence-based.</div>
+  </header>
+
+  <main class="container layout">
+    <!-- LEFT COLUMN: THERAPIES (FULL) -->
+    <aside class="card" aria-label="Therapies Catalogue">
+      <h3 style="margin-top:0">Therapies Catalogue</h3>
+      <p class="small">Click a therapy to view a compact, educational summary. For clinical use, consult official manuals and training guidelines.</p>
+      
+      <details>
+        <summary>Cognitive Behavioral Therapy (CBT)</summary>
+        <div class="pair"><div>Full name</div><div>Cognitive Behavioral Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Aaron T. Beck; Albert Ellis as precursor (REBT)</div></div>
+        <div class="pair"><div>Core principles</div><div>Thoughts, emotions, behaviors are interlinked; cognitive distortions maintain distress.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Cognitive restructuring, behavioral activation, exposure, homework, relapse prevention.</div></div>
+        <div class="pair"><div>When to use</div><div>Depression, anxiety disorders, OCD, insomnia, many others; strong evidence base.</div></div>
+        <div class="pair"><div>Example</div><div>Identify automatic thought "I will fail" → test prediction with behavioral experiment.</div></div>
+      </details>
+
+      <details>
+        <summary>Beck’s Cognitive Therapy</summary>
+        <div class="pair"><div>Full name</div><div>Cognitive Therapy (CT)</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Aaron T. Beck</div></div>
+        <div class="pair"><div>Core principles</div><div>Schema-driven negative biases lead to cognitive errors; collaborative empiricism.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Socratic questioning, thought records, schema work.</div></div>
+        <div class="pair"><div>When to use</div><div>Depression, anxiety, personality patterns with maladaptive schemas.</div></div>
+        <div class="pair"><div>Example</div><div>Downward-arrow to uncover core belief → generate balanced alternatives.</div></div>
+      </details>
+
+      <details>
+        <summary>REBT (Rational Emotive Behavior Therapy)</summary>
+        <div class="pair"><div>Full name</div><div>Rational Emotive Behavior Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Albert Ellis</div></div>
+        <div class="pair"><div>Core principles</div><div>ABC model: irrational beliefs (B) lead to maladaptive consequences (C).</div></div>
+        <div class="pair"><div>Main techniques</div><div>Disputation of irrational beliefs, rational emotive imagery, homework.</div></div>
+        <div class="pair"><div>When to use</div><div>Wide range of emotional problems where rigid demands/"musts" dominate.</div></div>
+        <div class="pair"><div>Example</div><div>Dispute "I must never make mistakes" → adopt flexible preference.</div></div>
+      </details>
+
+      <details>
+        <summary>DBT (Dialectical Behavior Therapy)</summary>
+        <div class="pair"><div>Full name</div><div>Dialectical Behavior Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Marsha M. Linehan</div></div>
+        <div class="pair"><div>Core principles</div><div>Dialectic of acceptance and change; biosocial model of emotion dysregulation.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Skills modules: mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness; individual + group + coaching + consultation team.</div></div>
+        <div class="pair"><div>When to use</div><div>Chronic emotion dysregulation, self-harm risk, borderline personality patterns.</div></div>
+        <div class="pair"><div>Example</div><div>Chain analysis of crisis → opposite action and skills practice.</div></div>
+      </details>
+
+      <details>
+        <summary>ACT (Acceptance and Commitment Therapy)</summary>
+        <div class="pair"><div>Full name</div><div>Acceptance and Commitment Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Steven C. Hayes, Kelly Wilson, Kirk Strosahl</div></div>
+        <div class="pair"><div>Core principles</div><div>Psychological flexibility via acceptance, cognitive defusion, present focus, self-as-context, values, committed action.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Values clarification, defusion metaphors, exposure as willingness, committed steps.</div></div>
+        <div class="pair"><div>When to use</div><div>Transdiagnostic; chronic pain, anxiety, depression, health behavior change.</div></div>
+        <div class="pair"><div>Example</div><div>Noticing "I can’t cope" → defusion exercise → action aligned with values.</div></div>
+      </details>
+
+      <details>
+        <summary>Mindfulness-Based (MBCT, MBSR)</summary>
+        <div class="pair"><div>Full name</div><div>MBCT: Mindfulness-Based Cognitive Therapy; MBSR: Mindfulness-Based Stress Reduction</div></div>
+        <div class="pair"><div>Founder/creator</div><div>MBCT: Segal, Williams, Teasdale; MBSR: Jon Kabat-Zinn</div></div>
+        <div class="pair"><div>Core principles</div><div>Mindful awareness, decentering from thoughts, nonjudgmental acceptance.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Formal mindfulness practices, body scan, mindful breathing, 8-week group format.</div></div>
+        <div class="pair"><div>When to use</div><div>Relapse prevention in depression (MBCT), stress/pain (MBSR), transdiagnostic.</div></div>
+        <div class="pair"><div>Example</div><div>Three-minute breathing space during rumination episodes.</div></div>
+      </details>
+
+      <details>
+        <summary>Schema Therapy</summary>
+        <div class="pair"><div>Full name</div><div>Schema-Focused Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Jeffrey E. Young</div></div>
+        <div class="pair"><div>Core principles</div><div>Early maladaptive schemas and modes drive patterns; limited reparenting.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Imagery rescripting, chair work, behavioral pattern-breaking.</div></div>
+        <div class="pair"><div>When to use</div><div>Chronic personality patterns, treatment-refractory cases.</div></div>
+        <div class="pair"><div>Example</div><div>Imagery rescripting of abandonment memory to meet unmet needs.</div></div>
+      </details>
+
+      <details>
+        <summary>Exposure Therapies (incl. ERP)</summary>
+        <div class="pair"><div>Full name</div><div>Exposure Therapy; ERP: Exposure and Response Prevention (for OCD)</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Mowrer/Lang tradition; ERP developed by Foa & colleagues</div></div>
+        <div class="pair"><div>Core principles</div><div>Extinction/inhibitory learning through graded exposure; prevent safety behaviors/rituals.</div></div>
+        <div class="pair"><div>Main techniques</div><div>In vivo, imaginal, interoceptive exposure; response prevention; hierarchy building.</div></div>
+        <div class="pair"><div>When to use</div><div>OCD (ERP), panic, social anxiety, PTSD (prolonged exposure), phobias.</div></div>
+        <div class="pair"><div>Example</div><div>ERP: touch “contaminated” doorknob without washing until anxiety habituates/inhibitory learning occurs.</div></div>
+      </details>
+
+      <details>
+        <summary>EMDR</summary>
+        <div class="pair"><div>Full name</div><div>Eye Movement Desensitization and Reprocessing</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Francine Shapiro</div></div>
+        <div class="pair"><div>Core principles</div><div>Adaptive Information Processing model: reprocessing traumatic memories with bilateral stimulation.</div></div>
+        <div class="pair"><div>Main techniques</div><div>8-phase protocol: history, preparation, assessment, desensitization, installation, body scan, closure, re-eval.</div></div>
+        <div class="pair"><div>When to use</div><div>PTSD and trauma-related symptoms; growing applications elsewhere.</div></div>
+        <div class="pair"><div>Example</div><div>Target worst image/cognition/emotion; sets of bilateral eye movements until distress reduces.</div></div>
+      </details>
+
+      <details>
+        <summary>Motivational Interviewing (MI)</summary>
+        <div class="pair"><div>Full name</div><div>Motivational Interviewing</div></div>
+        <div class="pair"><div>Founder/creator</div><div>William R. Miller & Stephen Rollnick</div></div>
+        <div class="pair"><div>Core principles</div><div>Collaborative, goal-oriented style to strengthen own motivation/commitment to change.</div></div>
+        <div class="pair"><div>Main techniques</div><div>OARS (open questions, affirmations, reflections, summaries); elicit change talk.</div></div>
+        <div class="pair"><div>When to use</div><div>Substance use, health behaviors, ambivalence about change.</div></div>
+        <div class="pair"><div>Example</div><div>Decisional balance and scaling questions to enhance readiness.</div></div>
+      </details>
+
+      <details>
+        <summary>Interpersonal Psychotherapy (IPT)</summary>
+        <div class="pair"><div>Full name</div><div>Interpersonal Psychotherapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Gerald Klerman, Myrna Weissman</div></div>
+        <div class="pair"><div>Core principles</div><div>Depression linked with interpersonal problem areas: grief, role disputes, role transitions, deficits.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Focus on current relationships, communication analysis, role negotiation.</div></div>
+        <div class="pair"><div>When to use</div><div>Depression, perinatal mood, some anxiety and eating disorders.</div></div>
+        <div class="pair"><div>Example</div><div>Map role dispute with spouse → rehearse negotiation strategies.</div></div>
+      </details>
+
+      <details>
+        <summary>Solution-Focused Brief Therapy (SFBT)</summary>
+        <div class="pair"><div>Full name</div><div>Solution-Focused Brief Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Steve de Shazer, Insoo Kim Berg</div></div>
+        <div class="pair"><div>Core principles</div><div>Build on strengths; future-focused; small changes lead to bigger changes.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Miracle question, scaling, exceptions, compliments, homework tasks.</div></div>
+        <div class="pair"><div>When to use</div><div>Brief settings, coaching, goal-focused therapy.</div></div>
+        <div class="pair"><div>Example</div><div>Define exceptions when the problem is less intense → amplify and repeat.</div></div>
+      </details>
+
+      <details>
+        <summary>Narrative Therapy</summary>
+        <div class="pair"><div>Full name</div><div>Narrative Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Michael White & David Epston</div></div>
+        <div class="pair"><div>Core principles</div><div>Problems are separate from people; re-authoring preferred identities.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Externalizing conversations, unique outcomes, re-membering practices.</div></div>
+        <div class="pair"><div>When to use</div><div>Identity and meaning-making concerns; community and family contexts.</div></div>
+        <div class="pair"><div>Example</div><div>Rename “the anxiety” as an external character and renegotiate its influence.</div></div>
+      </details>
+
+      <details>
+        <summary>Emotion-Focused Therapy (EFT)</summary>
+        <div class="pair"><div>Full name</div><div>Emotion-Focused Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Leslie Greenberg; (for couples) Sue Johnson</div></div>
+        <div class="pair"><div>Core principles</div><div>Emotion is primary organizer of experience; transformation via new emotional experiences.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Chair work, focusing, evocative responding; for couples: de-escalation, bonding events.</div></div>
+        <div class="pair"><div>When to use</div><div>Depression, trauma, couples distress.</div></div>
+        <div class="pair"><div>Example</div><div>Empty-chair dialogue to transform shame into assertive self-compassion.</div></div>
+      </details>
+
+      <details>
+        <summary>Person-Centered Therapy</summary>
+        <div class="pair"><div>Full name</div><div>Client-Centered (Person-Centered) Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Carl R. Rogers</div></div>
+        <div class="pair"><div>Core principles</div><div>Unconditional positive regard, empathy, congruence enable growth.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Non-directive stance, reflective listening, empathic understanding.</div></div>
+        <div class="pair"><div>When to use</div><div>Broad applicability; alliance-centered work.</div></div>
+        <div class="pair"><div>Example</div><div>Reflect and validate client experience → deepen self-exploration.</div></div>
+      </details>
+
+      <details>
+        <summary>Gestalt Therapy</summary>
+        <div class="pair"><div>Full name</div><div>Gestalt Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Fritz Perls, Laura Perls, Paul Goodman</div></div>
+        <div class="pair"><div>Core principles</div><div>Here-and-now awareness, experiential experiments, contact boundaries.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Empty-chair, exaggeration, enactment, dream work.</div></div>
+        <div class="pair"><div>When to use</div><div>Experiential growth, blocked affect/awareness.</div></div>
+        <div class="pair"><div>Example</div><div>Exaggerate a gesture to surface avoided emotion.</div></div>
+      </details>
+
+      <details>
+        <summary>Psychodynamic/Psychoanalytic</summary>
+        <div class="pair"><div>Full name</div><div>Psychodynamic / Psychoanalytic Psychotherapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Sigmund Freud; many contemporary schools</div></div>
+        <div class="pair"><div>Core principles</div><div>Unconscious processes, defenses, transference/countertransference, developmental history.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Free association, interpretation, working through, relational focus.</div></div>
+        <div class="pair"><div>When to use</div><div>Chronic/interpersonal patterns, personality organization, meaning-making.</div></div>
+        <div class="pair"><div>Example</div><div>Explore transference pattern repeating a past relationship dynamic.</div></div>
+      </details>
+
+      <details>
+        <summary>Family/Systemic Therapies</summary>
+        <div class="pair"><div>Full name</div><div>Structural, Bowenian, Strategic, and other Systemic Models</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Minuchin (Structural), Bowen (Bowenian), Haley/Madanes (Strategic)</div></div>
+        <div class="pair"><div>Core principles</div><div>Problems maintained by interactional patterns; systems/homeostasis.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Reframing, enactments, genograms, directives.</div></div>
+        <div class="pair"><div>When to use</div><div>Couples/families, adolescent difficulties, relational cycles.</div></div>
+        <div class="pair"><div>Example</div><div>Map negative cycle and create alternative bonding/solution patterns.</div></div>
+      </details>
+
+      <details>
+        <summary>Hypnotherapy</summary>
+        <div class="pair"><div>Full name</div><div>Clinical Hypnosis / Hypnotherapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Modern: Milton Erickson; broader history predates</div></div>
+        <div class="pair"><div>Core principles</div><div>Focused attention and suggestion to modify perception, sensation, cognition, behavior.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Induction, deepening, therapeutic suggestions, ego-strengthening, post-hypnotic cues.</div></div>
+        <div class="pair"><div>When to use</div><div>Pain, habit problems, anxiety; requires trained clinicians and screening.</div></div>
+        <div class="pair"><div>Example</div><div>Analgesia induction for acute procedural pain management.</div></div>
+      </details>
+
+      <details>
+        <summary>Compassion-Focused Therapy (CFT)</summary>
+        <div class="pair"><div>Full name</div><div>Compassion-Focused Therapy</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Paul Gilbert</div></div>
+        <div class="pair"><div>Core principles</div><div>Soothing system activation; address shame/self-criticism via compassion cultivation.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Soothing rhythm breathing, compassionate imagery, chair work with critic.</div></div>
+        <div class="pair"><div>When to use</div><div>High shame/self-criticism, trauma-related self-attacks.</div></div>
+        <div class="pair"><div>Example</div><div>Compassionate letter to self after failure trigger.</div></div>
+      </details>
+
+      <details>
+        <summary>Somatic Therapies</summary>
+        <div class="pair"><div>Full name</div><div>Somatic Experiencing, Sensorimotor Psychotherapy, etc.</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Peter Levine (SE), Pat Ogden (Sensorimotor)</div></div>
+        <div class="pair"><div>Core principles</div><div>Body-based processing of arousal/trauma; bottom-up regulation.</div></div>
+        <div class="pair"><div>Main techniques</div><div>Titration, pendulation, grounding, movement experiments.</div></div>
+        <div class="pair"><div>When to use</div><div>Trauma, dissociation, chronic arousal patterns (with appropriate training).</div></div>
+        <div class="pair"><div>Example</div><div>Track bodily sensations during trigger; pendulate between safety and discomfort to integrate.</div></div>
+      </details>
+
+      <details>
+        <summary>Biofeedback / Neurofeedback</summary>
+        <div class="pair"><div>Full name</div><div>Biofeedback and EEG-based Neurofeedback</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Multiple contributors (1960s+)</div></div>
+        <div class="pair"><div>Core principles</div><div>Self-regulation via real-time physiological feedback (HRV, EMG, EEG).</div></div>
+        <div class="pair"><div>Main techniques</div><div>HRV training, EMG relaxation, EEG operant conditioning protocols.</div></div>
+        <div class="pair"><div>When to use</div><div>Headache, anxiety, attention regulation; evidence varies by protocol.</div></div>
+        <div class="pair"><div>Example</div><div>HRV biofeedback 10-minute daily sessions to improve autonomic regulation.</div></div>
+      </details>
+
+      <details>
+        <summary>NLP (Neuro-Linguistic Programming)</summary>
+        <div class="pair"><div>Full name</div><div>Neuro-Linguistic Programming</div></div>
+        <div class="pair"><div>Founder/creator</div><div>Richard Bandler & John Grinder</div></div>
+        <div class="pair"><div>Core principles</div><div>Language and modeling of expert behavior (note: evidence base is limited/controversial).</div></div>
+        <div class="pair"><div>Main techniques</div><div>Anchoring, reframing, submodality work.</div></div>
+        <div class="pair"><div>When to use</div><div>Coaching/communication contexts with informed consent about evidence limits.</div></div>
+        <div class="pair"><div>Example</div><div>Use sensory-specific goal framing; evaluate outcomes critically.</div></div>
+      </details>
+    </aside>
+
+    <!-- RIGHT COLUMN: TESTS (FULL) -->
+    <section class="card test-list" aria-label="Psychological tests list">
+      <h3 style="margin-top:0">Psychological Tests Catalogue</h3>
+
+      <h4>Symptom Screeners & Disorder-Specific</h4>
+
+      <details>
+        <summary>PHQ-9 (Depression)</summary>
+        <div class="pair"><div>Full name</div><div>Patient Health Questionnaire-9</div></div>
+        <div class="pair"><div>Designed by</div><div>Kurt Kroenke, Robert L. Spitzer, Janet B. W. Williams (early 2000s)</div></div>
+        <div class="pair"><div>Used for</div><div>Screening and monitoring severity of depressive symptoms in adults.</div></div>
+        <div class="pair"><div>When to use</div><div>Primary care, mental health intake, repeated measurement for treatment follow-up.</div></div>
+        <div class="pair"><div>How to use</div><div>9 self-report items rated 0–3 for last two weeks; sum scores (0–27) with standard cut-offs for severity.</div></div>
+        <div class="pair"><div>Example</div><div>Client baseline PHQ-9 = 18 (moderately severe) → CBT initiated; after 6 weeks PHQ-9 = 8.</div></div>
+      </details>
+
+      <details>
+        <summary>GAD-7 (Anxiety)</summary>
+        <div class="pair"><div>Full name</div><div>Generalized Anxiety Disorder-7</div></div>
+        <div class="pair"><div>Designed by</div><div>Spitzer, Kroenke, Williams, Löwe (mid-2000s)</div></div>
+        <div class="pair"><div>Used for</div><div>Screening and severity of generalized anxiety symptoms.</div></div>
+        <div class="pair"><div>When to use</div><div>Primary care, mental health clinics, serial monitoring.</div></div>
+        <div class="pair"><div>How to use</div><div>7 self-report items, 0–3 Likert; total 0–21 with cut-points (5/10/15).</div></div>
+        <div class="pair"><div>Example</div><div>Pre/post CBT for GAD: GAD-7 drops from 15 to 7.</div></div>
+      </details>
+
+      <details>
+        <summary>BDI-II (Depression)</summary>
+        <div class="pair"><div>Full name</div><div>Beck Depression Inventory-II</div></div>
+        <div class="pair"><div>Designed by</div><div>Aaron T. Beck & colleagues (1996 revision)</div></div>
+        <div class="pair"><div>Used for</div><div>Assessing presence and severity of depressive symptoms.</div></div>
+        <div class="pair"><div>When to use</div><div>Clinical assessment, research studies, treatment monitoring.</div></div>
+        <div class="pair"><div>How to use</div><div>21 items scored 0–3; sum score interpreted via manual cut-offs.</div></div>
+        <div class="pair"><div>Example</div><div>Pre-treatment BDI-II = 29 → indicates severe depression; monitor change every 4 weeks.</div></div>
+      </details>
+
+      <details>
+        <summary>STAI (State–Trait Anxiety)</summary>
+        <div class="pair"><div>Full name</div><div>State-Trait Anxiety Inventory</div></div>
+        <div class="pair"><div>Designed by</div><div>Charles Spielberger and colleagues (1970s; updated)</div></div>
+        <div class="pair"><div>Used for</div><div>Measuring current (state) and general (trait) anxiety levels.</div></div>
+        <div class="pair"><div>When to use</div><div>Research and clinical settings to differentiate transient vs chronic anxiety.</div></div>
+        <div class="pair"><div>How to use</div><div>Two 20-item scales; 4-point Likert; convert to standard scores per manual.</div></div>
+        <div class="pair"><div>Example</div><div>Pre-exam STAI-S high while STAI-T moderate → situational anxiety emphasized in intervention.</div></div>
+      </details>
+
+      <details>
+        <summary>PCL-5 (PTSD)</summary>
+        <div class="pair"><div>Full name</div><div>PTSD Checklist for DSM-5</div></div>
+        <div class="pair"><div>Designed by</div><div>U.S. National Center for PTSD (2013+)</div></div>
+        <div class="pair"><div>Used for</div><div>Screening and monitoring PTSD symptom severity aligned to DSM-5 criteria.</div></div>
+        <div class="pair"><div>When to use</div><div>Post-trauma screening, treatment tracking, research.</div></div>
+        <div class="pair"><div>How to use</div><div>20 items (0–4); recommended cut-offs/context-specific; evaluate cluster scores.</div></div>
+        <div class="pair"><div>Example</div><div>Following a trauma-focused therapy, total PCL-5 decreases by ≥10 points → clinically meaningful change.</div></div>
+      </details>
+
+      <details>
+        <summary>Y-BOCS (OCD)</summary>
+        <div class="pair"><div>Full name</div><div>Yale–Brown Obsessive Compulsive Scale</div></div>
+        <div class="pair"><div>Designed by</div><div>Wayne K. Goodman et al. (late 1980s)</div></div>
+        <div class="pair"><div>Used for</div><div>Clinician-rated severity of obsessions and compulsions.</div></div>
+        <div class="pair"><div>When to use</div><div>Diagnostic evaluation, severity tracking in OCD treatment.</div></div>
+        <div class="pair"><div>How to use</div><div>Semi-structured interview; 10 core items rated 0–4; total 0–40.</div></div>
+        <div class="pair"><div>Example</div><div>ERP course reduces Y-BOCS from 28 to 14 (moderate → mild).</div></div>
+      </details>
+
+      <details>
+        <summary>AUDIT (Alcohol)</summary>
+        <div class="pair"><div>Full name</div><div>Alcohol Use Disorders Identification Test</div></div>
+        <div class="pair"><div>Designed by</div><div>WHO (Saunders et al., 1993)</div></div>
+        <div class="pair"><div>Used for</div><div>Screening hazardous/harmful alcohol use.</div></div>
+        <div class="pair"><div>When to use</div><div>Primary care, emergency, mental health intake.</div></div>
+        <div class="pair"><div>How to use</div><div>10 items; scores ≥8 suggest hazardous use (contextual norms apply).</div></div>
+        <div class="pair"><div>Example</div><div>Brief MI session after elevated AUDIT prompts reduction plan and follow-up.</div></div>
+      </details>
+
+      <details>
+        <summary>DAST-10 (Drugs)</summary>
+        <div class="pair"><div>Full name</div><div>Drug Abuse Screening Test-10</div></div>
+        <div class="pair"><div>Designed by</div><div>Harvey Skinner (1982; short forms later)</div></div>
+        <div class="pair"><div>Used for</div><div>Screening for problematic non-alcohol drug use.</div></div>
+        <div class="pair"><div>When to use</div><div>Primary care, addiction services, research cohorts.</div></div>
+        <div class="pair"><div>How to use</div><div>10 yes/no items; higher scores indicate higher risk; follow with diagnostic interview.</div></div>
+        <div class="pair"><div>Example</div><div>DAST-10=5 triggers referral for comprehensive assessment.</div></div>
+      </details>
+
+      <details>
+        <summary>PSQI (Sleep)</summary>
+        <div class="pair"><div>Full name</div><div>Pittsburgh Sleep Quality Index</div></div>
+        <div class="pair"><div>Designed by</div><div>Buysse et al. (1989)</div></div>
+        <div class="pair"><div>Used for</div><div>Assessing sleep quality and disturbances over 1 month.</div></div>
+        <div class="pair"><div>When to use</div><div>Insomnia screening, baseline for CBT-I, research on sleep.</div></div>
+        <div class="pair"><div>How to use</div><div>19 self-report items → 7 component scores → global score (0–21).</div></div>
+        <div class="pair"><div>Example</div><div>Pre/post CBT-I: PSQI from 13 to 6.</div></div>
+      </details>
+
+      <details>
+        <summary>MMPI-2-RF (Personality/Psychopathology)</summary>
+        <div class="pair"><div>Full name</div><div>Minnesota Multiphasic Personality Inventory-2 Restructured Form</div></div>
+        <div class="pair"><div>Designed by</div><div>Tellegen, Ben-Porath & colleagues (2008)</div></div>
+        <div class="pair"><div>Used for</div><div>Broad assessment of personality and psychopathology with validity scales.</div></div>
+        <div class="pair"><div>When to use</div><div>Clinical assessment, forensic, pre-surgical evaluations.</div></div>
+        <div class="pair"><div>How to use</div><div>338 items; T-scores across validity and substantive scales; interpretation per manual.</div></div>
+        <div class="pair"><div>Example</div><div>Elevated internalizing scales with valid profile supports mood/anxiety formulation.</div></div>
+      </details>
+
+      <details>
+        <summary>PAI (Personality)</summary>
+        <div class="pair"><div>Full name</div><div>Personality Assessment Inventory</div></div>
+        <div class="pair"><div>Designed by</div><div>Leslie Morey (1991; updates)</div></div>
+        <div class="pair"><div>Used for</div><div>Assessment of clinical syndromes, treatment planning, and risk.</div></div>
+        <div class="pair"><div>When to use</div><div>Outpatient/inpatient, forensic, research.</div></div>
+        <div class="pair"><div>How to use</div><div>344 items; validity + clinical scales with T-score interpretation.</div></div>
+        <div class="pair"><div>Example</div><div>High Borderline Features + Anxiety scales guide DBT-informed plan.</div></div>
+      </details>
+
+      <details>
+        <summary>WAIS-IV (Adult IQ)</summary>
+        <div class="pair"><div>Full name</div><div>Wechsler Adult Intelligence Scale – Fourth Edition</div></div>
+        <div class="pair"><div>Designed by</div><div>David Wechsler; latest ed. by Pearson (2008; country adaptations vary)</div></div>
+        <div class="pair"><div>Used for</div><div>Comprehensive adult cognitive ability (FSIQ + index scores).</div></div>
+        <div class="pair"><div>When to use</div><div>Neuropsych eval, disability assessments, educational planning.</div></div>
+        <div class="pair"><div>How to use</div><div>Individually administered subtests; standardized scoring to index/FSIQ.</div></div>
+        <div class="pair"><div>Example</div><div>Low Processing Speed with average other indices → consider attentional/processing interventions.</div></div>
+      </details>
+
+      <details>
+        <summary>MoCA (Cognitive Screen)</summary>
+        <div class="pair"><div>Full name</div><div>Montreal Cognitive Assessment</div></div>
+        <div class="pair"><div>Designed by</div><div>Ziad Nasreddine (2005)</div></div>
+        <div class="pair"><div>Used for</div><div>Brief screening for mild cognitive impairment.</div></div>
+        <div class="pair"><div>When to use</div><div>Primary care, neurology, psychiatry, research cohorts.</div></div>
+        <div class="pair"><div>How to use</div><div>Approx. 10-minute bedside tool; total score out of 30 with education adjustment.</div></div>
+        <div class="pair"><div>Example</div><div>MoCA 22/30 prompts full neuropsychological testing.</div></div>
+      </details>
+
+      <details>
+        <summary>Conners-4 (ADHD)</summary>
+        <div class="pair"><div>Full name</div><div>Conners 4th Edition</div></div>
+        <div class="pair"><div>Designed by</div><div>C. Keith Conners; latest ed. (2020s)</div></div>
+        <div class="pair"><div>Used for</div><div>Assessment of ADHD symptoms and related behaviors (parent/teacher/self).</div></div>
+        <div class="pair"><div>When to use</div><div>Child/adolescent ADHD evaluation with multi-informant approach.</div></div>
+        <div class="pair"><div>How to use</div><div>Standardized rating scales producing T-scores and validity indicators.</div></div>
+        <div class="pair"><div>Example</div><div>Cross-setting elevations (home/school) support ADHD diagnosis alongside clinical interview.</div></div>
+      </details>
+
+      <details>
+        <summary>Vineland-3 (Adaptive)</summary>
+        <div class="pair"><div>Full name</div><div>Vineland Adaptive Behavior Scales, Third Edition</div></div>
+        <div class="pair"><div>Designed by</div><div>Sparrow, Cicchetti, Saulnier (2016)</div></div>
+        <div class="pair"><div>Used for</div><div>Adaptive functioning across Communication, Daily Living, Socialization, Motor (younger).</div></div>
+        <div class="pair"><div>When to use</div><div>Developmental disability evaluations, autism assessments, services eligibility.</div></div>
+        <div class="pair"><div>How to use</div><div>Caregiver interview or rating forms; domain standard scores.</div></div>
+        <div class="pair"><div>Example</div><div>Communication low, Socialization average → targeted speech-language supports.</div></div>
+      </details>
+
+      <details>
+        <summary>WHODAS 2.0 (Functioning)</summary>
+        <div class="pair"><div>Full name</div><div>World Health Organization Disability Assessment Schedule 2.0</div></div>
+        <div class="pair"><div>Designed by</div><div>WHO (2010)</div></div>
+        <div class="pair"><div>Used for</div><div>Measuring disability across six domains; DSM-5 recommended.</div></div>
+        <div class="pair"><div>When to use</div><div>Baseline and follow-up of functional impairment across health conditions.</div></div>
+        <div class="pair"><div>How to use</div><div>12- or 36-item versions; compute domain and summary scores per manual.</div></div>
+        <div class="pair"><div>Example</div><div>WHODAS improves post-therapy paralleling symptom reduction.</div></div>
+      </details>
+
+      <h4>Additional Core Measures</h4>
+
+      <details>
+        <summary>CAPS-5 (PTSD Interview)</summary>
+        <div class="pair"><div>Full name</div><div>Clinician-Administered PTSD Scale for DSM-5</div></div>
+        <div class="pair"><div>Designed by</div><div>National Center for PTSD; Weathers et al. (2013+)</div></div>
+        <div class="pair"><div>Used for</div><div>Gold-standard clinician interview to diagnose PTSD and rate symptom severity and impairment.</div></div>
+        <div class="pair"><div>When to use</div><div>Diagnostic evaluations, clinical trials, and outcome monitoring where structured diagnosis is required.</div></div>
+        <div class="pair"><div>How to use</div><div>Semi-structured interview aligning to DSM-5 criteria; frequency/intensity ratings over a defined index trauma and time frame; scoring per manual.</div></div>
+        <div class="pair"><div>Example</div><div>Post-trauma eval: CAPS-5 meets Criteria B–E with clinically significant distress → confirms PTSD diagnosis pre-treatment.</div></div>
+      </details>
+
+      <details>
+        <summary>OCI-R (OCD Self-report)</summary>
+        <div class="pair"><div>Full name</div><div>Obsessive-Compulsive Inventory – Revised</div></div>
+        <div class="pair"><div>Designed by</div><div>Foa et al. (2002)</div></div>
+        <div class="pair"><div>Used for</div><div>Assessing OCD symptom dimensions (washing, checking, ordering, obsessing, hoarding, neutralizing) and overall severity.</div></div>
+        <div class="pair"><div>When to use</div><div>Screening and monitoring during ERP/CBT; research on OCD subtypes.</div></div>
+        <div class="pair"><div>How to use</div><div>18 items rated 0–4 over the past month; subscale and total scores; cut-points vary by setting.</div></div>
+        <div class="pair"><div>Example</div><div>High Checking and Ordering subscales guide exposure hierarchy toward lock and symmetry rituals.</div></div>
+      </details>
+
+      <details>
+        <summary>PANSS (Psychosis)</summary>
+        <div class="pair"><div>Full name</div><div>Positive and Negative Syndrome Scale</div></div>
+        <div class="pair"><div>Designed by</div><div>Kay, Fiszbein, & Opler (1987)</div></div>
+        <div class="pair"><div>Used for</div><div>Clinician-rated assessment of positive, negative, and general psychopathology symptoms in schizophrenia-spectrum disorders.</div></div>
+        <div class="pair"><div>When to use</div><div>Baseline severity and treatment response tracking in psychosis; antipsychotic trials.</div></div>
+        <div class="pair"><div>How to use</div><div>Semi-structured interview; 30 items scored 1–7; derive subscale and total scores; training improves reliability.</div></div>
+        <div class="pair"><div>Example</div><div>Marked reduction in Positive subscale after 8 weeks corresponds to remission criteria in study protocol.</div></div>
+      </details>
+
+      <details>
+        <summary>DERS (Emotion Regulation)</summary>
+        <div class="pair"><div>Full name</div><div>Difficulties in Emotion Regulation Scale</div></div>
+        <div class="pair"><div>Designed by</div><div>Gratz & Roemer (2004)</div></div>
+        <div class="pair"><div>Used for</div><div>Self-report of emotion regulation problems across awareness, clarity, acceptance, impulse, goals, and strategies.</div></div>
+        <div class="pair"><div>When to use</div><div>Assessment and outcomes in DBT/ACT/CFT; research on emotion dysregulation.</div></div>
+        <div class="pair"><div>How to use</div><div>36 items (or brief forms); Likert ratings; higher scores indicate greater difficulties; subscale profiles inform treatment targets.</div></div>
+        <div class="pair"><div>Example</div><div>Elevated Impulse and Strategies subscales → prioritize distress tolerance and skills generalization modules.</div></div>
+      </details>
+
+      <details>
+        <summary>SF-36 (Quality of Life)</summary>
+        <div class="pair"><div>Full name</div><div>36-Item Short Form Health Survey</div></div>
+        <div class="pair"><div>Designed by</div><div>Ware & Sherbourne; RAND/QualityMetric (1990s+)</div></div>
+        <div class="pair"><div>Used for</div><div>Generic health-related quality of life across 8 domains; produces Physical and Mental Component Summary scores.</div></div>
+        <div class="pair"><div>When to use</div><div>Clinical research, population studies, health services evaluation.</div></div>
+        <div class="pair"><div>How to use</div><div>Self-report items with standardized scoring and norm-based T-scores; license/version may vary.</div></div>
+        <div class="pair"><div>Example</div><div>Improved MCS with stable PCS after psychotherapy suggests mental health gains independent of physical status.</div></div>
+      </details>
+
+      <details>
+        <summary>ADOS-2 (Autism Observation)</summary>
+        <div class="pair"><div>Full name</div><div>Autism Diagnostic Observation Schedule, Second Edition</div></div>
+        <div class="pair"><div>Designed by</div><div>Lord, Rutter, DiLavore, Risi, Gotham, Bishop (2000s; 2nd ed.)</div></div>
+        <div class="pair"><div>Used for</div><div>Standardized, semi-structured observation for Autism Spectrum Disorder across language/age modules.</div></div>
+        <div class="pair"><div>When to use</div><div>Comprehensive ASD evaluations (with parent history such as ADI-R), research protocols.</div></div>
+        <div class="pair"><div>How to use</div><div>Choose module by language level; administer activities; score algorithm for Social Affect and Restricted/Repetitive Behaviors; compare to cutoffs.</div></div>
+        <div class="pair"><div>Example</div><div>Module 3 algorithm exceeds ASD cutoff → combined with ADI-R supports ASD diagnosis.</div></div>
+      </details>
+
+    </section>
+  </main>
+
+  <footer>
+    <div>Created by Psy.G.Al</div>
+    <div>© 2025 Psychology Pulse. All Rights Reserved</div>
+  </footer>
+</body>
+</html>
